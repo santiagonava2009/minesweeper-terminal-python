@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+venv/
+logic_test.py
+Test.py
